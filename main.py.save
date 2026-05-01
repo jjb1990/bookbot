@@ -1,0 +1,12 @@
+def main():
+	get_book_text('frankenstein.txt')
+def get_book_text(book):
+
+f=	with open('/home/jbhacks/workspace/jbhacks/bookbot/books/'+ book) as f:
+		file.contents = f.read()
+
+
+
+
+
+main()	
